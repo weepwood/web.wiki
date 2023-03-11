@@ -51,8 +51,8 @@ window.addEventListener("hashchange", function (event) {
 当然使用该功能，并不是为了考虑怎么优雅的打开微信，如果你恰好使用 [Obsidian](https://obsidian.md/)、OneNote 等本地笔记软件，这些笔记软件，会生成指向对应笔记的链接。
 例如：
 
-- obsidian://open?vault=Obsidian%20Vault&file=2023-02-20
-- onenote:#页面测试&section-id={4CBB3981-A285-49EA-B562-3994A5929DAE}
+- [obsidian://open?vault=Obsidian%20Vault&file=2023-02-20](obsidian://open?vault=Obsidian%20Vault&file=2023-02-20)
+- [onenote:#页面测试&section-id={4CBB3981-A285-49EA-B562-3994A5929DAE}](onenote:#页面测试&section-id={4CBB3981-A285-49EA-B562-3994A5929DAE})
 
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/10369700/1676908512305-bdcea854-274c-463d-951f-24ab847e07b0.png#averageHue=%232f2f2f&clientId=u1488df4d-e966-4&from=paste&height=440&id=MDYtF&name=image.png&originHeight=605&originWidth=474&originalType=binary&ratio=1.375&rotation=0&showTitle=true&size=59765&status=done&style=stroke&taskId=u24350f46-72a9-4d93-a7e7-8a0c4138c4a&title=Obsidian&width=344.72727272727275 "Obsidian")
 
